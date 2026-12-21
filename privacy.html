@@ -33,7 +33,7 @@ p,li{color:var(--dim)}a{color:#9aa4ff}
 </ul>
 
 <h2>Playing over the internet</h2>
-<p>If a host shares a Stream link, controller input travels through the host's own Tailscale connection. Tailscale's privacy policy covers that service.</p>
+<p>When a host uses Stream, the phone and the host's computer find each other through our matchmaker on Cloudflare. It only sees a scrambled room name made from the join code, never the code itself, and keeps nothing once they're connected. Then the phone and the computer usually talk directly, so each can see the other's internet address, as in most online games. On networks that block that, Cloudflare's relay carries the button presses. Cloudflare may log internet addresses for security.</p>
 
 <h2>Trusted links on the host computer</h2>
 <p>When a host goes live, Party Pad on their computer (Mac or Windows) asks our address service for a random name, such as k7m2qx9dfh.play.speakr.cloud, so phones get a secure link. The computer sends us its home network address (such as 192.168.1.20), which is published in public DNS under that random name. Let's Encrypt issues the certificate and lists the name in public certificate logs. To prevent abuse we keep a scrambled code made from the computer's internet address for up to two days, and a note that the name exists. Nothing about players, phones or games is sent. The service runs on Cloudflare, with DNS by deSEC. A name nobody uses for 120 days is removed. The iPhone app doesn't contact this service.</p>
