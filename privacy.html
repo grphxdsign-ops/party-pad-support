@@ -18,10 +18,10 @@ p,li{color:var(--dim)}a{color:#9aa4ff}
 <body>
 <main>
 <h1>Privacy policy</h1>
-<p>Party Pad (for Mac and Windows) and Party Pad Controller (for iPhone). Last updated 17 December 2026.</p>
+<p>Party Pad (for Mac and Windows) and Party Pad Controller (for iPhone). Last updated 21 December 2026.</p>
 
 <h2>The short version</h2>
-<p>We don't collect, store or sell any personal data. There are no accounts, ads, analytics or tracking.</p>
+<p>We don't sell or share personal data, and there are no accounts, ads, analytics or tracking. The one thing a host's computer sends us is its home network address, to make a secure link (see below).</p>
 
 <h2>What the apps do with your information</h2>
 <ul>
@@ -34,6 +34,9 @@ p,li{color:var(--dim)}a{color:#9aa4ff}
 
 <h2>Playing over the internet</h2>
 <p>If a host shares a Stream link, controller input travels through the host's own Tailscale connection. Tailscale's privacy policy covers that service.</p>
+
+<h2>Trusted links on the host computer</h2>
+<p>When a host goes live, Party Pad on their computer (Mac or Windows) asks our address service for a random name, such as k7m2qx9dfh.play.speakr.cloud, so phones get a secure link. The computer sends us its home network address (such as 192.168.1.20), which is published in public DNS under that random name. Let's Encrypt issues the certificate and lists the name in public certificate logs. To prevent abuse we keep a scrambled code made from the computer's internet address for up to two days, and a note that the name exists. Nothing about players, phones or games is sent. The service runs on Cloudflare, with DNS by deSEC. A name nobody uses for 120 days is removed. The iPhone app doesn't contact this service.</p>
 
 <h2>Optional custom domain on the Mac</h2>
 <p>If a host sets up their own domain in Party Pad for Mac, the app contacts IONOS (their domain provider) and Let's Encrypt to set it up. The key for this is kept in the Mac's Keychain and used only for that. Let's Encrypt lists the domain name in public certificate logs.</p>
